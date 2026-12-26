@@ -1,0 +1,14 @@
+# Saída de compilação — o jar do mod é artefato, não fonte
+out/
+build/
+bin/
+*.class
+*.jar
+
+# Editores e sistema
+.vs/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
