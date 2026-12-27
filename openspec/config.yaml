@@ -4,10 +4,15 @@ schema: spec-driven
 # Add only constraints that should guide OpenSpec artifacts and workflows.
 # Include constraints an agent cannot infer by reading the code.
 # Keep general project documentation and discoverable codebase facts out.
-# Example:
-#   context: |
-#     Designs and tasks must cover Windows, macOS, and Linux
-#     Write all artifacts in Spanish
+context: |
+  Language: pt-BR
+  All artifacts must be written in pt-BR (português do Brasil).
+  Keep OpenSpec structural headings and the SHALL/MUST keywords in English.
+  This project is a Java code mod for Songs of Syx 0.70.x (version folder V70).
+  The local installation ships the game's full source (info/SongsOfSyx-sources.jar)
+  and a JDK (jre/bin). Verify every game mechanic in that source before asserting
+  it, and never trust community documentation written for v0.71 — the mod system
+  changed completely between V70 and V71.
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
